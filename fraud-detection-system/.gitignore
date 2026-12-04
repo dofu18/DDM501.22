@@ -1,0 +1,28 @@
+# Local data
+data/*
+!data/README.md
+/data/**/*.csv
+/data/**/*.parquet
+
+# Local environment and credentials
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+
+# Model and experiment outputs
+models/
+mlruns/
+mlartifacts/
+*.pkl
+*.joblib
+*.model
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
